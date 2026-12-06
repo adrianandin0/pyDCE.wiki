@@ -1,4 +1,4 @@
-[English](Functional-Guide-(EN)) | **Español** | [繁體中文](功能指南-(ZH-TW))
+[English](Functional-Guide-(EN)) | **Español** | [简体中文](功能指南-(ZH-CN))
 
 # Guía Funcional Completa de pyDCE
 
@@ -191,6 +191,9 @@ Todos los ajustes con diálogo ofrecen **vista previa en tiempo real**, botones 
 
 ### Menú Ver
 - Permite mostrar u ocultar cada panel lateral (**Herramientas**, **Color**, **Capas**, **Historial**, **Color avanzado**) sin cerrar el menú entre clics, además de **Restablecer paneles** para volver a mostrar todos.
+
+### Menú Complementos
+- **Administrar complementos...**: Permite instalar paquetes de complementos en formato `.7z`, habilitar, deshabilitar o eliminar los instalados sin reiniciar el programa. Los complementos habilitados se listan debajo del separador y cuentan con aislamiento de errores y modo a prueba de fallos ante cierres inesperados (`--safe-mode`).
 
 ### Menú Ayuda / Acerca de
 - Muestra la ventana **Acerca de pyDCE** con la versión instalada, enlaces de contacto/repositorio y créditos de íconos (en macOS agrupa también *Atajos de teclado...* dentro del menú *Ayuda*).
