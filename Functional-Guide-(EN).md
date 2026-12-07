@@ -193,7 +193,7 @@ All dialog-based adjustments provide **live preview**, per-slider reset buttons 
 - Toggle visibility of each side dock (**Tools**, **Color**, **Layers**, **History**, **Advanced Color**) without closing the menu between clicks, plus **Reset Panels** to show all docks.
 
 ### Plugins Menu
-- **Manage plugins...**: Install `.7z` plugin packages, and enable, disable, or remove installed plugins without restarting the application. Enabled plugins are listed below the separator, featuring error isolation and automatic safe-mode protection after unexpected shutdowns (`--safe-mode`).
+- **Manage plugins...**: Install `.7z` plugin packages, and enable, disable, or remove installed plugins without restarting the application. Enabled plugins are listed below the separator, featuring error isolation and automatic safe-mode protection after unexpected shutdowns (`--safe-mode`). To build your own plugins, see [Creating Custom Plugins](Creating-Plugins-(EN)).
 
 ### Help / About Menu
 - Opens **About pyDCE** showing the installed version, contact/repository links, and icon credits (on macOS, *Keyboard Shortcuts...* is also grouped under *Help*).
