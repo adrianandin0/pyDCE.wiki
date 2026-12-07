@@ -193,7 +193,7 @@ Todos los ajustes con diálogo ofrecen **vista previa en tiempo real**, botones 
 - Permite mostrar u ocultar cada panel lateral (**Herramientas**, **Color**, **Capas**, **Historial**, **Color avanzado**) sin cerrar el menú entre clics, además de **Restablecer paneles** para volver a mostrar todos.
 
 ### Menú Complementos
-- **Administrar complementos...**: Permite instalar paquetes de complementos en formato `.7z`, habilitar, deshabilitar o eliminar los instalados sin reiniciar el programa. Los complementos habilitados se listan debajo del separador y cuentan con aislamiento de errores y modo a prueba de fallos ante cierres inesperados (`--safe-mode`).
+- **Administrar complementos...**: Permite instalar paquetes de complementos en formato `.7z`, habilitar, deshabilitar o eliminar los instalados sin reiniciar el programa. Los complementos habilitados se listan debajo del separador y cuentan con aislamiento de errores y modo a prueba de fallos ante cierres inesperados (`--safe-mode`). Para desarrollar tus propios complementos, consulta la [Guía para Crear Complementos](Crear-Plugins-(ES)).
 
 ### Menú Ayuda / Acerca de
 - Muestra la ventana **Acerca de pyDCE** con la versión instalada, enlaces de contacto/repositorio y créditos de íconos (en macOS agrupa también *Atajos de teclado...* dentro del menú *Ayuda*).
